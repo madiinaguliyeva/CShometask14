@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\madic#\CShomework\hometask14\bin\Debug\net10.0\hometask14.exe
+C:\Users\user\Desktop\madic#\CShomework\hometask14\bin\Debug\net10.0\hometask14.deps.json
+C:\Users\user\Desktop\madic#\CShomework\hometask14\bin\Debug\net10.0\hometask14.runtimeconfig.json
+C:\Users\user\Desktop\madic#\CShomework\hometask14\bin\Debug\net10.0\hometask14.dll
+C:\Users\user\Desktop\madic#\CShomework\hometask14\bin\Debug\net10.0\hometask14.pdb
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\hometask14.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\hometask14.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\hometask14.AssemblyInfo.cs
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\hometask14.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\hometask14.sourcelink.json
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\hometask14.dll
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\refint\hometask14.dll
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\hometask14.pdb
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\hometask14.genruntimeconfig.cache
+C:\Users\user\Desktop\madic#\CShomework\hometask14\obj\Debug\net10.0\ref\hometask14.dll
